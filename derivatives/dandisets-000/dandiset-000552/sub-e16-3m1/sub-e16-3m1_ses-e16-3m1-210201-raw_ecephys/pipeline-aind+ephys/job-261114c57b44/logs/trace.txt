@@ -1,0 +1,11 @@
+task_id	hash	native_id	name	status	exit	submit	duration	realtime	%cpu	peak_rss	peak_vmem	rchar	wchar
+1	7c/16ee5d	30727831	save_provenance (provenance)	COMPLETED	0	2026-11-27 13:51:12.209	2m 23s	55ms	9.2%	0	0	215.5 KB	124.8 KB
+2	60/a867e8	30727834	job_dispatch (job-dispatch)	COMPLETED	0	2026-11-27 13:51:12.527	18m 18s	23.6s	24.6%	6.7 GB	8.5 GB	37.6 MB	1.3 MB
+6	85/957bdd	30728873	nwb_ecephys (nwb-ecephys)	COMPLETED	0	2026-11-27 14:09:33.068	1d 5h 56m 9s	2h 29m 22s	392.6%	16 GB	19.8 GB	1.5 TB	1.2 GB
+3	f9/84e136	30728871	preprocessing (preprocessing)	COMPLETED	0	2026-11-27 14:09:31.571	1d 16h 40m 52s	13m 3s	885.6%	8.8 GB	15.5 GB	364.8 GB	15.8 GB
+4	9f/7eb6ac	30728875	preprocessing (preprocessing)	COMPLETED	0	2026-11-27 14:09:33.430	1d 17h 34m 45s	9m 2s	842.5%	8.9 GB	15.6 GB	244.9 GB	15.8 GB
+7	38/d77b0a	30728877	preprocessing (preprocessing)	COMPLETED	0	2026-11-27 14:09:34.989	1d 20h 48m 9s	9m 7s	846.1%	8.8 GB	15.6 GB	246.6 GB	15.8 GB
+5	63/09486f	30728879	preprocessing (preprocessing)	FAILED	-	2026-11-27 14:09:36.565	1d 22h 15m 47s	7m 4s	-	-	-	-	-
+8	99/55616f	30943168	spikesort_dartsort (spikesort-dartsort)	ABORTED	-	2026-11-29 06:50:24.559	-	-	-	-	-	-	-
+9	b6/0e20c9	30946019	spikesort_dartsort (spikesort-dartsort)	ABORTED	-	2026-11-29 07:44:19.261	-	-	-	-	-	-	-
+10	e8/525f89	30958019	spikesort_dartsort (spikesort-dartsort)	ABORTED	-	2026-11-29 10:57:45.263	-	-	-	-	-	-	-

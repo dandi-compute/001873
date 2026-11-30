@@ -17,8 +17,8 @@ assetsSummary:
     name: Brain Imaging Data Structure (BIDS)
     schemaKey: StandardsType
   measurementTechnique: []
-  numberOfBytes: 161696231
-  numberOfFiles: 1879
+  numberOfBytes: 351706971
+  numberOfFiles: 2663
   schemaKey: AssetsSummary
   species: []
   variableMeasured: []

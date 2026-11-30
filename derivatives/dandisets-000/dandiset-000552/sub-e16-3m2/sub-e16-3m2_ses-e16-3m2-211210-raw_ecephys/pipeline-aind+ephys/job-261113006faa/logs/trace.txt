@@ -1,0 +1,19 @@
+task_id	hash	native_id	name	status	exit	submit	duration	realtime	%cpu	peak_rss	peak_vmem	rchar	wchar
+1	6d/ce71c1	30766525	save_provenance (provenance)	COMPLETED	0	2026-11-27 21:22:14.654	1m 33s	52ms	25.4%	0	0	216 KB	124.8 KB
+2	4d/f02a80	30766524	job_dispatch (job-dispatch)	COMPLETED	0	2026-11-27 21:22:14.355	7h 39m 14s	4m 17s	90.7%	19.7 GB	20.1 GB	39.1 MB	2.8 MB
+6	30/e05f0f	30813173	nwb_ecephys (nwb-ecephys)	COMPLETED	0	2026-11-28 05:01:29.766	1d 49m 49s	9h 44m 13s	396.4%	16 GB	19.8 GB	16.3 TB	4 GB
+4	c4/3f786b	30813171	preprocessing (preprocessing)	FAILED	-	2026-11-28 05:01:29.229	1d 7h 23m 20s	7m 5s	-	-	-	-	-
+3	5e/5f35c8	30813172	preprocessing (preprocessing)	ABORTED	-	2026-11-28 05:01:29.500	-	-	-	-	-	-	-
+7	36/a237d2	30813174	preprocessing (preprocessing)	ABORTED	-	2026-11-28 05:01:30.377	-	-	-	-	-	-	-
+5	69/239a5b	30813175	preprocessing (preprocessing)	ABORTED	-	2026-11-28 05:01:30.648	-	-	-	-	-	-	-
+8	e6/57b252	30813176	preprocessing (preprocessing)	ABORTED	-	2026-11-28 05:01:30.898	-	-	-	-	-	-	-
+9	95/dd6fdf	30813177	preprocessing (preprocessing)	ABORTED	-	2026-11-28 05:01:31.170	-	-	-	-	-	-	-
+11	08/c72b40	30813178	preprocessing (preprocessing)	ABORTED	-	2026-11-28 05:01:31.417	-	-	-	-	-	-	-
+10	b9/d1fe36	30813179	preprocessing (preprocessing)	ABORTED	-	2026-11-28 05:01:31.666	-	-	-	-	-	-	-
+3	5e/5f35c8	30813172	preprocessing (preprocessing)	FAILED	-	2026-11-28 05:01:29.500	1d 7h 23m 21s	7m 6s	-	-	-	-	-
+7	36/a237d2	30813174	preprocessing (preprocessing)	FAILED	-	2026-11-28 05:01:30.377	1d 7h 23m 20s	7m 6s	-	-	-	-	-
+5	69/239a5b	30813175	preprocessing (preprocessing)	FAILED	-	2026-11-28 05:01:30.648	1d 7h 23m 20s	7m 6s	-	-	-	-	-
+8	e6/57b252	30813176	preprocessing (preprocessing)	FAILED	-	2026-11-28 05:01:30.898	1d 7h 23m 20s	7m 6s	-	-	-	-	-
+9	95/dd6fdf	30813177	preprocessing (preprocessing)	FAILED	-	2026-11-28 05:01:31.170	1d 7h 23m 19s	7m 6s	-	-	-	-	-
+11	08/c72b40	30813178	preprocessing (preprocessing)	FAILED	-	2026-11-28 05:01:31.417	1d 7h 23m 19s	7m 6s	-	-	-	-	-
+10	b9/d1fe36	30813179	preprocessing (preprocessing)	FAILED	-	2026-11-28 05:01:31.666	1d 7h 23m 19s	7m 6s	-	-	-	-	-
