@@ -1,0 +1,36 @@
+{
+  "Name": "DANDI Compute: LFP pipeline output for Dandiset 000687",
+  "BIDSVersion": "1.10",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "DANDI Compute: LFP Pipeline",
+      "Description": "A minimal SpikeInterface-based LFP extraction pipeline run from a container.",
+      "Version": "v0.13.6",
+      "CodeURL": "ghcr.io/dandi-compute/dandi-compute-lfp:v0.13.6"
+    },
+    {
+      "Name": "DANDI Compute: Code",
+      "Description": "The primary source code for orchestration on MIT Engaging.",
+      "Version": "v0.13.6+d781dee095779342668d6ae8980bc978dbac66ef",
+      "CodeURL": "https://github.com/dandi-compute/dandi-compute-core"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://dandiarchive.org/dandiset/000687/"
+    }
+  ],
+  "DandiCompute": {
+    "job_id": "job-26120494374e",
+    "dandiset_id": "000687",
+    "within_dandiset_path": "sub-swil105/sub-swil105_ses-20220415T160508_ecephys.nwb",
+    "content_id": "faa0f17c-67e3-41f0-87c8-daddfecc4025",
+    "pipeline": "lfp",
+    "version": "v0.13.6",
+    "codebase": "v0.13.6",
+    "params": "2f6768c",
+    "config": "",
+    "params_key": "default"
+  }
+}
