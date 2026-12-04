@@ -18,3 +18,19 @@
 	path = derivatives/dandisets-000/dandiset-000409/sub-KS051/sub-KS051_ses-7082d8ff-255a-47d7-a839-bf093483ec30_desc-raw_ecephys/pipeline-aind+ephys/job-2606245831f8/derivatives/postprocessed/block0_acquisition-ElectricalSeriesProbe01AP_recording1.zarr
 	url = https://github.com/dandizarrs/83476d5f-1ce9-45b9-a098-afd8f249206c
 	datalad-id = f8206f94-6a41-4e22-980d-a3bf0dea4704
+[submodule "derivatives/dandisets-000/dandiset-000409/sub-ZM-1897/sub-ZM-1897_ses-e5fae088-ed96-4d9b-82f9-dfd13c259d52_desc-raw_ecephys/pipeline-aind+ephys/job-26111676dc82/derivatives/postprocessed/block0_acquisition-ElectricalSeriesProbe00AP_recording1.zarr"]
+	path = derivatives/dandisets-000/dandiset-000409/sub-ZM-1897/sub-ZM-1897_ses-e5fae088-ed96-4d9b-82f9-dfd13c259d52_desc-raw_ecephys/pipeline-aind+ephys/job-26111676dc82/derivatives/postprocessed/block0_acquisition-ElectricalSeriesProbe00AP_recording1.zarr
+	url = https://github.com/dandizarrs/a659acf7-5829-46a9-98f7-5f1096ae972d
+	datalad-id = 78bb9bfe-3b6b-4e1d-a4d4-9c7563aef245
+[submodule "derivatives/dandisets-001/dandiset-001132/sub-7D-4/sub-7D-4_ses-20240928T165241_ecephys/pipeline-aind+ephys/job-2609117f8f42/derivatives/postprocessed/block0_acquisition-ElectricalSeries_recording1.zarr"]
+	path = derivatives/dandisets-001/dandiset-001132/sub-7D-4/sub-7D-4_ses-20240928T165241_ecephys/pipeline-aind+ephys/job-2609117f8f42/derivatives/postprocessed/block0_acquisition-ElectricalSeries_recording1.zarr
+	url = https://github.com/dandizarrs/4f4ef0d3-f3fe-4727-a332-b6d291bd5273
+	datalad-id = 35510758-5a78-43de-9213-5f02f4426ffa
+[submodule "derivatives/dandisets-001/dandiset-001374/sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys/pipeline-aind+ephys/job-260911d6af58/derivatives/postprocessed/block0_acquisition-ElectricalSeries_recording1.zarr"]
+	path = derivatives/dandisets-001/dandiset-001374/sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys/pipeline-aind+ephys/job-260911d6af58/derivatives/postprocessed/block0_acquisition-ElectricalSeries_recording1.zarr
+	url = https://github.com/dandizarrs/4e1f82aa-7be9-42be-ab84-aaa847df62be
+	datalad-id = cf14bf77-b8a2-4b2c-a36a-a98cf1feb26a
+[submodule "derivatives/dandisets-001/dandiset-001374/sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys/pipeline-aind+ephys/job-260911cd03c8/derivatives/postprocessed/block0_acquisition-ElectricalSeries_recording1.zarr"]
+	path = derivatives/dandisets-001/dandiset-001374/sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys/pipeline-aind+ephys/job-260911cd03c8/derivatives/postprocessed/block0_acquisition-ElectricalSeries_recording1.zarr
+	url = https://github.com/dandizarrs/ded23ef0-1627-4d67-a33b-109870f663cf
+	datalad-id = df935c07-b235-4087-bfd0-e36cf4ad8f97
