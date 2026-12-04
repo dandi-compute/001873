@@ -1,0 +1,6 @@
+task_id	hash	native_id	name	status	exit	submit	duration	realtime	%cpu	peak_rss	peak_vmem	rchar	wchar
+1	21/f5562e	31091277	save_provenance (provenance)	COMPLETED	0	2026-11-30 12:32:51.348	1m 34s	12ms	37.2%	0	0	218.6 KB	127.4 KB
+2	d6/58197b	31091278	job_dispatch (job-dispatch)	COMPLETED	0	2026-11-30 12:32:52.570	9h 24m 43s	2.8s	58.6%	171.1 MB	487.6 MB	37 MB	749.4 KB
+3	d6/c58380	31140993	nwb_ecephys (nwb-ecephys)	COMPLETED	0	2026-11-30 21:57:37.234	7h 35m 14s	5m 54s	1.0%	7.3 GB	10 GB	54.8 MB	24.8 MB
+4	69/ab5f93	31140995	preprocessing (preprocessing)	COMPLETED	0	2026-11-30 21:57:39.012	7h 35m 32s	2m 48s	8.6%	6.5 GB	15.4 GB	68.5 MB	53.4 MB
+5	bc/8f3f46	31172354	spikesort_lupin (spikesort-lupin)	FAILED	-	2026-12-01 05:33:11.450	2h 56m 15s	-	-	-	-	-	-
