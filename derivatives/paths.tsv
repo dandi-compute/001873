@@ -3,6 +3,10 @@ job-2611135730fc	derivatives/dandisets-000/dandiset-000022/sub-791857600/sub-791
 job-261122919713	derivatives/dandisets-000/dandiset-000059/sub-MS22/sub-MS22_ses-Peter-MS22-180625-162932-concat_behavior+ecephys/pipeline-lfp/job-261122919713/dataset_description.json	b855771c-d5b1-437c-9a46-a6b900b964b0
 job-261124f994b8	derivatives/dandisets-000/dandiset-000067/sub-EE/sub-EE_ses-EE-210_ecephys/pipeline-lfp/job-261124f994b8/dataset_description.json	86cb3238-e120-4b74-b5cf-29a69099bab0
 job-261123b6bd39	derivatives/dandisets-000/dandiset-000213/sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3468um-1252um-20160226-160226-124132_behavior+ecephys/pipeline-lfp/job-261123b6bd39/dataset_description.json	ba1fe199-f0a1-4de2-9a6b-023b122925b5
+job-261207b2f9cd	derivatives/dandisets-000/dandiset-000213/sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3540um-1288um-20160227-160227-121226_behavior+ecephys/pipeline-lfp/job-261207b2f9cd/dataset_description.json	ad67b278-1997-41cf-88da-717d7ed95dba
+job-261207b2f9cd	derivatives/dandisets-000/dandiset-000213/sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3540um-1288um-20160227-160227-121226_behavior+ecephys/pipeline-lfp/job-261207b2f9cd/logs/duct_stderr	68b465d2-0b62-4509-af93-af555d489742
+job-261207b2f9cd	derivatives/dandisets-000/dandiset-000213/sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3540um-1288um-20160227-160227-121226_behavior+ecephys/pipeline-lfp/job-261207b2f9cd/logs/duct_usage.jsonl	8f96b254-6450-4cb1-87ba-be305aff8629
+job-261207b2f9cd	derivatives/dandisets-000/dandiset-000213/sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3540um-1288um-20160227-160227-121226_behavior+ecephys/pipeline-lfp/job-261207b2f9cd/logs/job-32025912_slurm.log	5be8b30d-c131-4c27-b40b-c0079eaecc1b
 job-261202c2e1b3	derivatives/dandisets-000/dandiset-000218/sub-DT9/sub-DT9_ses-20170509-468um-36um-170509-103451_behavior+ecephys/pipeline-lfp/job-261202c2e1b3/dataset_description.json	934fec5c-506c-407a-a2b8-e832e34617b8
 job-261202c2e1b3	derivatives/dandisets-000/dandiset-000218/sub-DT9/sub-DT9_ses-20170509-468um-36um-170509-103451_behavior+ecephys/pipeline-lfp/job-261202c2e1b3/logs/job-31291920_slurm.log	f1eed148-3bc1-42ca-92bc-b9d6fc38f6da
 job-2610049b1e0f	derivatives/dandisets-000/dandiset-000397/sub-Pt01/sub-Pt01_ecephys/pipeline-aind+ephys/job-2610049b1e0f/dataset_description.json	ae5f6132-7b49-4590-b63b-93a957ef0511
@@ -165,6 +169,11 @@ job-2611288842bc	derivatives/dandisets-000/dandiset-000473/sub-128516/sub-128516
 job-2611288c7c98	derivatives/dandisets-000/dandiset-000473/sub-128516/sub-128516_ses-128516-20191215-probe0_desc-raw_ecephys/pipeline-aind+ephys/job-2611288c7c98/dataset_description.json	78f1967b-cd7c-4065-ab85-1ae5baa2eb6b
 job-2611288c7c98	derivatives/dandisets-000/dandiset-000473/sub-128516/sub-128516_ses-128516-20191215-probe0_desc-raw_ecephys/pipeline-aind+ephys/job-2611288c7c98/logs/job-30968020_slurm.log	5c8fe6e3-63f7-4d11-81f4-948ad35200a6
 job-2611288c7c98	derivatives/dandisets-000/dandiset-000473/sub-128516/sub-128516_ses-128516-20191215-probe0_desc-raw_ecephys/pipeline-aind+ephys/job-2611288c7c98/logs/nextflow.log	a6b7d6a3-dbbb-4545-9b77-51b996da7946
+job-261201265240	derivatives/dandisets-000/dandiset-000473/sub-147463/sub-147463_ses-147463-20191113-probe0_desc-raw_ecephys/pipeline-lfp/job-261201265240/dataset_description.json	d2086297-5d1b-478b-a4df-f95524d0b770
+job-261201265240	derivatives/dandisets-000/dandiset-000473/sub-147463/sub-147463_ses-147463-20191113-probe0_desc-raw_ecephys/pipeline-lfp/job-261201265240/logs/duct_info.json	e71cf3e0-db16-430e-ba1e-de965893860e
+job-261201265240	derivatives/dandisets-000/dandiset-000473/sub-147463/sub-147463_ses-147463-20191113-probe0_desc-raw_ecephys/pipeline-lfp/job-261201265240/logs/duct_stderr	c31fc22a-b32b-4062-9cf0-03d1d562ec7d
+job-261201265240	derivatives/dandisets-000/dandiset-000473/sub-147463/sub-147463_ses-147463-20191113-probe0_desc-raw_ecephys/pipeline-lfp/job-261201265240/logs/duct_usage.jsonl	89333b15-5427-45cf-adf0-b09b0489fefd
+job-261201265240	derivatives/dandisets-000/dandiset-000473/sub-147463/sub-147463_ses-147463-20191113-probe0_desc-raw_ecephys/pipeline-lfp/job-261201265240/logs/job-31155210_slurm.log	e876ab6d-a116-49bb-a85f-55ae3d7e1253
 job-261116041648	derivatives/dandisets-000/dandiset-000552/sub-e13-26m1/sub-e13-26m1_ses-e13-26m1-211124-raw_ecephys/pipeline-aind+ephys/job-261116041648/dataset_description.json	b3638ca5-e24d-4489-83f3-e8c4316f13d2
 job-261116041648	derivatives/dandisets-000/dandiset-000552/sub-e13-26m1/sub-e13-26m1_ses-e13-26m1-211124-raw_ecephys/pipeline-aind+ephys/job-261116041648/logs/dag.html	1475b330-12c1-4da5-86ec-8549ed3f0bb8
 job-261116041648	derivatives/dandisets-000/dandiset-000552/sub-e13-26m1/sub-e13-26m1_ses-e13-26m1-211124-raw_ecephys/pipeline-aind+ephys/job-261116041648/logs/job-29752979_slurm.log	a5b7829a-977f-4f10-a742-4b0956c8dc40
@@ -333,9 +342,15 @@ job-261118bdba20	derivatives/dandisets-000/dandiset-000687/sub-swil112/sub-swil1
 job-26111670fc7b	derivatives/dandisets-000/dandiset-000689/sub-H12/sub-H12_ses-12-2019-08-30-20-05-12-Disc4_ecephys/pipeline-lfp/job-26111670fc7b/dataset_description.json	3907a23d-4ffe-4524-92d1-6e7fb1e02883
 job-2611140456d5	derivatives/dandisets-000/dandiset-000696/sub-TR8/sub-TR8_ecephys/pipeline-lfp/job-2611140456d5/dataset_description.json	d320471c-e3a1-42a0-9d2a-affd71482283
 job-261122a7943b	derivatives/dandisets-000/dandiset-000710/sub-VR32/sub-VR32_ecephys/pipeline-lfp/job-261122a7943b/dataset_description.json	15baccef-4dab-4829-8ea7-066a4e4fbb1e
+job-26113034e260	derivatives/dandisets-000/dandiset-000710/sub-VR32/sub-VR32_ecephys/pipeline-lfp/job-26113034e260/dataset_description.json	48ce12e4-7de1-4614-aee6-0225348bee8b
 job-261112eaacbc	derivatives/dandisets-000/dandiset-000710/sub-VR36/sub-VR36_ecephys/pipeline-lfp/job-261112eaacbc/dataset_description.json	2062bf32-00d1-46d2-8131-7770245a3523
 job-261106231095	derivatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-261106231095/dataset_description.json	453545a8-b24a-4280-bce1-4be7b89d2ffc
 job-26111632faab	derivatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-26111632faab/dataset_description.json	6d314671-debe-4937-ac7b-1a0f6853aa64
+job-261205bab31e	derivatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-261205bab31e/dataset_description.json	9027228b-832e-46b8-a274-ab75ab165cfe
+job-261205bab31e	derivatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-261205bab31e/logs/duct_info.json	65e62c4e-cd7b-480d-9e76-e3270bdc985e
+job-261205bab31e	derivatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-261205bab31e/logs/duct_stderr	ed516f45-6a75-4d64-a7f1-0195e5475c14
+job-261205bab31e	derivatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-261205bab31e/logs/duct_usage.jsonl	6ac67bdd-6f2d-43c7-854c-96ec65048922
+job-261205bab31e	derivatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-261205bab31e/logs/job-31717686_slurm.log	ad42b29b-8107-464c-92c5-24ffb69f8180
 job-261201a3c8e5	derivatives/dandisets-000/dandiset-000892/Neuropixels/sub-260330second/sub-260330second_ses-g0/pipeline-aind+ephys/job-261201a3c8e5/dataset_description.json	1e54f8f7-c563-49bf-aff4-4f65731c3369
 job-261201a3c8e5	derivatives/dandisets-000/dandiset-000892/Neuropixels/sub-260330second/sub-260330second_ses-g0/pipeline-aind+ephys/job-261201a3c8e5/logs/job-31183228_slurm.log	adbe4251-b2af-48e1-9dde-3d783e4d7272
 job-261201a3c8e5	derivatives/dandisets-000/dandiset-000892/Neuropixels/sub-260330second/sub-260330second_ses-g0/pipeline-aind+ephys/job-261201a3c8e5/logs/nextflow.log	10c82013-d39f-4a84-a105-71b7167c5f91
@@ -909,6 +924,11 @@ job-2611127d950e	derivatives/dandisets-001/dandiset-001282/sub-C/sub-C_ses-20220
 job-2611127d950e	derivatives/dandisets-001/dandiset-001282/sub-C/sub-C_ses-20220218T140109_ecephys/pipeline-aind+ephys/job-2611127d950e/logs/nextflow.log	caffb917-68db-4b40-a60a-d96b5b4c3335
 job-261112988372	derivatives/dandisets-001/dandiset-001282/sub-C/sub-C_ses-20220218T140109_ecephys/pipeline-aind+ephys/job-261112988372/dataset_description.json	957c93f5-2a73-430d-abc8-03b86b09b85f
 job-261112f4fdc8	derivatives/dandisets-001/dandiset-001282/sub-C/sub-C_ses-20220218T140109_ecephys/pipeline-aind+ephys/job-261112f4fdc8/dataset_description.json	e064c50b-f96d-4f80-9fe1-e619ca6b23cb
+job-261201dc3526	derivatives/dandisets-001/dandiset-001282/sub-C/sub-C_ses-20220218T140109_ecephys/pipeline-lfp/job-261201dc3526/dataset_description.json	a5d20bcc-a979-456f-a565-c1497382dc23
+job-261201dc3526	derivatives/dandisets-001/dandiset-001282/sub-C/sub-C_ses-20220218T140109_ecephys/pipeline-lfp/job-261201dc3526/logs/duct_info.json	0b289d66-fad7-4b48-8c9a-13707356cdc8
+job-261201dc3526	derivatives/dandisets-001/dandiset-001282/sub-C/sub-C_ses-20220218T140109_ecephys/pipeline-lfp/job-261201dc3526/logs/duct_stderr	54eb8666-1c39-48c6-beea-5e38b4553831
+job-261201dc3526	derivatives/dandisets-001/dandiset-001282/sub-C/sub-C_ses-20220218T140109_ecephys/pipeline-lfp/job-261201dc3526/logs/duct_usage.jsonl	39d25ffa-0025-4c40-8e2e-efe8528f732a
+job-261201dc3526	derivatives/dandisets-001/dandiset-001282/sub-C/sub-C_ses-20220218T140109_ecephys/pipeline-lfp/job-261201dc3526/logs/job-31155212_slurm.log	78d225ec-0772-47aa-bcf2-69887570ca0e
 job-2611187c65d4	derivatives/dandisets-001/dandiset-001336/sub-BO14/sub-BO14_ses-BO14-W5D1-062524-50uA_ecephys/pipeline-lfp/job-2611187c65d4/dataset_description.json	7ea1a5c2-d77e-4651-b19f-331befe625cc
 job-261126293a54	derivatives/dandisets-001/dandiset-001336/sub-SO1/sub-SO1_ses-SO1-230706-PreStim_ecephys/pipeline-lfp/job-261126293a54/dataset_description.json	650a50ae-5ad5-4d67-ba58-7b5cb3b631a3
 job-261124ccbf02	derivatives/dandisets-001/dandiset-001363/sub-BH625/sub-BH625_ses-20241206T203504_ecephys/pipeline-lfp/job-261124ccbf02/dataset_description.json	f89bbc73-285f-4e40-b9f4-aa7775cf80c3
@@ -1153,6 +1173,11 @@ job-26112419aa20	derivatives/dandisets-001/dandiset-001469/sub-Chronic-Implant-4
 job-26112419aa20	derivatives/dandisets-001/dandiset-001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-q8k7hx_ecephys/pipeline-aind+ephys/job-26112419aa20/logs/trace.txt	32e64c9d-8294-4689-b520-2106a275c676
 job-261124202f17	derivatives/dandisets-001/dandiset-001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-q8k7hx_ecephys/pipeline-aind+ephys/job-261124202f17/dataset_description.json	c5b6fc89-1612-4ecb-9ff8-1aab38f46cdd
 job-26112484f642	derivatives/dandisets-001/dandiset-001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-q8k7hx_ecephys/pipeline-aind+ephys/job-26112484f642/dataset_description.json	269be585-aa0c-48f6-950a-4e809fd5ed33
+job-2612068fd63a	derivatives/dandisets-001/dandiset-001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-zzab4o_ecephys/pipeline-lfp/job-2612068fd63a/dataset_description.json	8c94c7dc-8da0-478c-8692-d3817f2abee6
+job-2612068fd63a	derivatives/dandisets-001/dandiset-001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-zzab4o_ecephys/pipeline-lfp/job-2612068fd63a/logs/duct_info.json	dbf80a4c-8191-449b-99fb-f31e5f8f6a6e
+job-2612068fd63a	derivatives/dandisets-001/dandiset-001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-zzab4o_ecephys/pipeline-lfp/job-2612068fd63a/logs/duct_stderr	3f895bee-a0a2-41ff-8440-f09878781b53
+job-2612068fd63a	derivatives/dandisets-001/dandiset-001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-zzab4o_ecephys/pipeline-lfp/job-2612068fd63a/logs/duct_usage.jsonl	f51eed55-cba8-4878-b870-de43be34b842
+job-2612068fd63a	derivatives/dandisets-001/dandiset-001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-zzab4o_ecephys/pipeline-lfp/job-2612068fd63a/logs/job-31861270_slurm.log	c8854ecb-8649-4d8f-9605-a96511f9c6a6
 job-26091183fc6e	derivatives/dandisets-001/dandiset-001470/sourcedata/sub-M537/ses-2025+04+10/sub-M537_ses-2025-04-10_ecephys/pipeline-aind+ephys/job-26091183fc6e/dataset_description.json	ff1c5ee6-0710-463b-96bc-2ce9c3e9f2d1
 job-26091183fc6e	derivatives/dandisets-001/dandiset-001470/sourcedata/sub-M537/ses-2025+04+10/sub-M537_ses-2025-04-10_ecephys/pipeline-aind+ephys/job-26091183fc6e/derivatives/block0_acquisition-ElectricalSeriesAPImec0_recording1_groupNeuropixelsImec0Shank0/drift_map.png	80511421-b2c2-4e76-bbaa-c11a2a8fc950
 job-26091183fc6e	derivatives/dandisets-001/dandiset-001470/sourcedata/sub-M537/ses-2025+04+10/sub-M537_ses-2025-04-10_ecephys/pipeline-aind+ephys/job-26091183fc6e/derivatives/block0_acquisition-ElectricalSeriesAPImec0_recording1_groupNeuropixelsImec0Shank0/motion.png	79b29cba-27b2-4e83-93e0-2f4f2df11073
@@ -1202,6 +1227,7 @@ job-26091183fc6e	derivatives/dandisets-001/dandiset-001470/sourcedata/sub-M537/s
 job-26091183fc6e	derivatives/dandisets-001/dandiset-001470/sourcedata/sub-M537/ses-2025+04+10/sub-M537_ses-2025-04-10_ecephys/pipeline-aind+ephys/job-26091183fc6e/logs/timeline.html	a14e459b-8954-46ee-99e8-65208216622f
 job-26091183fc6e	derivatives/dandisets-001/dandiset-001470/sourcedata/sub-M537/ses-2025+04+10/sub-M537_ses-2025-04-10_ecephys/pipeline-aind+ephys/job-26091183fc6e/logs/trace.txt	3b0efaf0-699b-4ff3-ac02-97d89530e1ad
 job-26110961708a	derivatives/dandisets-001/dandiset-001475/sub-RMBE112m1/sub-RMBE112m1_ses-2b2F8_ephys/pipeline-lfp/job-26110961708a/dataset_description.json	fc4d2450-b73f-4d00-b6bf-5f11bb1ce0ad
+job-261130e755b9	derivatives/dandisets-001/dandiset-001475/sub-RMBE112m1/sub-RMBE112m1_ses-2b2F8_ephys/pipeline-lfp/job-261130e755b9/dataset_description.json	362e7f29-d143-47cb-b856-1e7c734fdf80
 job-2611160e458a	derivatives/dandisets-001/dandiset-001603/sub-HO1/sub-HO1_ses-20250924T011900_ecephys/pipeline-aind+ephys/job-2611160e458a/dataset_description.json	7745130a-4240-45e4-bc0e-964db9ce7479
 job-2611160e458a	derivatives/dandisets-001/dandiset-001603/sub-HO1/sub-HO1_ses-20250924T011900_ecephys/pipeline-aind+ephys/job-2611160e458a/logs/dag.html	892db888-0a1a-49fc-af3d-c858bbeaa183
 job-2611160e458a	derivatives/dandisets-001/dandiset-001603/sub-HO1/sub-HO1_ses-20250924T011900_ecephys/pipeline-aind+ephys/job-2611160e458a/logs/job-29752995_slurm.log	43bfd417-b1f2-4681-b140-1ef9b87a3726
@@ -1269,6 +1295,7 @@ job-26100370a10e	derivatives/dandisets-001/dandiset-001603/sub-HO3/sub-HO3_ses-2
 job-26100370a10e	derivatives/dandisets-001/dandiset-001603/sub-HO3/sub-HO3_ses-20250912T144841_ecephys/pipeline-aind+ephys/job-26100370a10e/logs/timeline.html	b20b6625-485b-4a50-a9df-fc59e53a8eea
 job-26100370a10e	derivatives/dandisets-001/dandiset-001603/sub-HO3/sub-HO3_ses-20250912T144841_ecephys/pipeline-aind+ephys/job-26100370a10e/logs/trace.txt	92b07551-e927-479b-b993-8eef61c4bc00
 job-26112839542e	derivatives/dandisets-001/dandiset-001603/sub-HO3/sub-HO3_ses-20250924T011903_ecephys/pipeline-lfp/job-26112839542e/dataset_description.json	20436555-02e9-491b-9c0d-b91385064cb6
+job-2611302bb7c5	derivatives/dandisets-001/dandiset-001603/sub-HO3/sub-HO3_ses-20250926T121244_ecephys/pipeline-lfp/job-2611302bb7c5/dataset_description.json	c8d82cd3-aa16-41c4-aa67-d78fa6412d34
 job-2609105b715d	derivatives/dandisets-001/dandiset-001603/sub-HO3/sub-HO3_ses-20250926T121259_ecephys/pipeline-aind+ephys/job-2609105b715d/dataset_description.json	880722c6-94ba-4c43-894e-a584409496f2
 job-2609105b715d	derivatives/dandisets-001/dandiset-001603/sub-HO3/sub-HO3_ses-20250926T121259_ecephys/pipeline-aind+ephys/job-2609105b715d/derivatives/postprocessed/block0_acquisition-ElectricalSeries_recording1.zarr	410e3fe4-c6c1-486b-8ce2-5506685b7567
 job-2609105b715d	derivatives/dandisets-001/dandiset-001603/sub-HO3/sub-HO3_ses-20250926T121259_ecephys/pipeline-aind+ephys/job-2609105b715d/derivatives/visualization/block0_acquisition-ElectricalSeries_recording1/drift_map.png	439e5808-d800-4598-bfd9-39f8b94fdada
@@ -1544,6 +1571,7 @@ job-261129c6243d	derivatives/dandisets-001/dandiset-001788/sub-BRC2/sub-BRC2_ses
 job-26112383eb98	derivatives/dandisets-001/dandiset-001788/sub-BRO3/sub-BRO3_ses-260304-BRO3-day7_ecephys/pipeline-lfp/job-26112383eb98/dataset_description.json	d596b54c-2491-430c-925a-ce7e00f0face
 job-26112840179d	derivatives/dandisets-001/dandiset-001827/sub-240530/sub-240530_ses-12_ecephys/pipeline-lfp/job-26112840179d/dataset_description.json	4250b4a9-2505-4149-a619-72351118d8a9
 job-261113f3d8c6	derivatives/dandisets-001/dandiset-001827/sub-240530/sub-240530_ses-16_ecephys/pipeline-lfp/job-261113f3d8c6/dataset_description.json	12cb1a58-6e29-4d2e-97c2-06d672fb07d5
+job-26113083df61	derivatives/dandisets-001/dandiset-001827/sub-240530/sub-240530_ses-19_ecephys/pipeline-lfp/job-26113083df61/dataset_description.json	731f6f77-f44b-4cd0-b4ae-c94ebdd651b3
 job-261127061db6	derivatives/dandisets-001/dandiset-001827/sub-240530/sub-240530_ses-6_ecephys/pipeline-lfp/job-261127061db6/dataset_description.json	744ff624-6dcd-4df4-8766-15e05510dc3a
 job-261118a36f59	derivatives/dandisets-001/dandiset-001827/sub-240613/sub-240613_ses-7_ecephys/pipeline-lfp/job-261118a36f59/dataset_description.json	53284004-380e-4533-b485-4550fc0d0c80
 job-261121c4f162	derivatives/dandisets-001/dandiset-001850/sub-hCO-MEA-Fluidpocket-3/sub-hCO-MEA-Fluidpocket-3_ses-20260216T154348_ecephys+ophys/pipeline-lfp/job-261121c4f162/dataset_description.json	1b75df4a-abcc-462e-a842-99d0a1f31282
@@ -1568,6 +1596,7 @@ job-26110849d059	derivatives/dandisets-001/dandiset-001961/sub-rat71/sub-rat71_s
 job-26120246c38a	derivatives/dandisets-001/dandiset-001961/sub-rat71/sub-rat71_ses-2026-07-29T18-38-04McsRecording_ecephys/pipeline-lfp/job-26120246c38a/dataset_description.json	465d6b1f-4dea-4c93-9132-c88365b8e667
 job-26120246c38a	derivatives/dandisets-001/dandiset-001961/sub-rat71/sub-rat71_ses-2026-07-29T18-38-04McsRecording_ecephys/pipeline-lfp/job-26120246c38a/logs/job-31291913_slurm.log	2fcbcc68-a0fc-47cc-b56b-33075238e2ee
 job-261121588b8b	derivatives/dandisets-002/dandiset-002014/sub-Monkey-T/sub-Monkey-T_ses-09272024_ecephys/pipeline-lfp/job-261121588b8b/dataset_description.json	a06fbb5d-6d20-4fb3-8767-d0723cca5a5e
+job-261130e075e1	derivatives/dandisets-002/dandiset-002014/sub-Monkey-T/sub-Monkey-T_ses-09272024_ecephys/pipeline-lfp/job-261130e075e1/dataset_description.json	e5708639-b6ef-46e3-8435-9c67bad4194a
 job-26111212a0f6	derivatives/dandisets-002/dandiset-002044/sub-Wallie/sub-Wallie_ses-Wallie-20220912_behavior+ecephys+image/pipeline-lfp/job-26111212a0f6/dataset_description.json	74196eb3-916e-46bb-b203-0990a80ace01
 job-261119b8be66	derivatives/dandisets-002/dandiset-002052/sub-BUZ32-REC4/sub-BUZ32-REC4_ses-conditioning_ecephys/pipeline-lfp/job-261119b8be66/dataset_description.json	3e42c6cb-fa7e-483b-8ffb-68949bae48d4
 job-2611230c3069	derivatives/dandisets-002/dandiset-002052/sub-BUZ32-REC4/sub-BUZ32-REC4_ses-habituation_ecephys/pipeline-lfp/job-2611230c3069/dataset_description.json	bce7ed6f-f93c-46a1-b4b6-468b2425b248
