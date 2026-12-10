@@ -32,7 +32,7 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 35412915184
+  numberOfBytes: 35412915213
   numberOfFiles: 3735
   numberOfSubjects: 1
   schemaKey: AssetsSummary
