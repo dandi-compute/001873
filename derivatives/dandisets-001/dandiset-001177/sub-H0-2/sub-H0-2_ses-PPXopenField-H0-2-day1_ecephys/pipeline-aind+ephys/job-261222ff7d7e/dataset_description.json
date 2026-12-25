@@ -1,0 +1,37 @@
+{
+  "Name": "DANDI Compute: AIND Ephys pipeline output for Dandiset 001177",
+  "BIDSVersion": "1.10",
+  "DatasetType": "study",
+  "GeneratedBy": [
+    {
+      "Name": "AIND Ephys Pipeline",
+      "Description": "The AIND ephys pipeline, run at a released version.",
+      "Version": "1.5.3+f7570f4b40f3762d1d8a2c220d79f870a9521d15",
+      "CodeURL": "https://github.com/AllenNeuralDynamics/aind-ephys-pipeline/tree/1.5.3"
+    },
+    {
+      "Name": "DANDI Compute: Code",
+      "Description": "The primary source code for orchestration of AIND on MIT Engaging.",
+      "Version": "v0.13.26+61447e5fc34c40976ede96dde53d9a8cd0950966",
+      "CodeURL": "https://github.com/dandi-compute/dandi-compute-core"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://dandiarchive.org/dandiset/001177/"
+    }
+  ],
+  "DandiCompute": {
+    "job_id": "job-261222ff7d7e",
+    "dandiset_id": "001177",
+    "within_dandiset_path": "sub-H0-2/sub-H0-2_ses-PPXopenField-H0-2-day1_ecephys.nwb",
+    "content_id": "9da9f8fc-7b51-4b11-9260-d10cf4c3ea87",
+    "pipeline": "aind+ephys",
+    "version": "1.5.3",
+    "codebase": "v0.13.26",
+    "params": "82a9959",
+    "config": "8aec4ca",
+    "params_key": "lupin",
+    "config_key": "default"
+  }
+}

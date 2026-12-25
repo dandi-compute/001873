@@ -1,0 +1,3 @@
+task_id	hash	native_id	name	status	exit	submit	duration	realtime	%cpu	peak_rss	peak_vmem	rchar	wchar
+1	aa/136e46	34082232	save_provenance (provenance)	COMPLETED	0	2026-12-22 07:21:21.218	2m 15s	21ms	50.8%	0	0	228 KB	127.2 KB
+2	0b/b8a4b8	34082228	job_dispatch (job-dispatch)	FAILED	1	2026-12-22 07:21:21.041	4m 11s	47ms	-	-	-	-	-
