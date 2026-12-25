@@ -1,0 +1,13 @@
+task_id	hash	native_id	name	status	exit	submit	duration	realtime	%cpu	peak_rss	peak_vmem	rchar	wchar
+1	3c/fc9fd4	31505633	save_provenance (provenance)	CACHED	0	2026-12-03 15:05:53.811	2m 9s	28ms	20.9%	0	0	218.6 KB	127.2 KB
+2	bc/fd989a	31505635	job_dispatch (job-dispatch)	CACHED	0	2026-12-03 15:05:54.056	1d 16h 5m 3s	3.3s	44.2%	286.1 MB	601.8 MB	38.6 MB	2.3 MB
+3	a6/0eaf34	31965324	nwb_ecephys (nwb-ecephys)	COMPLETED	0	2026-12-06 15:56:57.292	12m 12s	1m 48s	4.9%	21 GB	24.1 GB	56.5 MB	59.5 MB
+4	d9/384c79	31965326	preprocessing (preprocessing)	FAILED	137	2026-12-06 15:56:58.607	14h 17m 48s	8m 15s	-	-	-	-	-
+5	e0/efa420	32064100	preprocessing (preprocessing)	FAILED	137	2026-12-07 06:14:47.350	2h 22m 25s	2m 50s	-	-	-	-	-
+6	f6/d8cf8d	32078032	preprocessing (preprocessing)	FAILED	137	2026-12-07 08:37:12.268	48m 10s	3m 30s	-	-	-	-	-
+7	14/8225ee	32083220	preprocessing (preprocessing)	COMPLETED	0	2026-12-07 09:25:22.405	1h 15m 15s	3m 54s	37.8%	80.3 GB	89.8 GB	70 MB	60.6 GB
+8	c3/7eb8e9	32090710	spikesort_lupin (spikesort-lupin)	FAILED	137	2026-12-07 10:40:37.557	8m 5s	6m 55s	-	-	-	-	-
+9	e1/887301	32091798	spikesort_lupin (spikesort-lupin)	FAILED	137	2026-12-07 10:48:42.753	24m 4s	2m 30s	-	-	-	-	-
+10	63/8983d7	32093695	spikesort_lupin (spikesort-lupin)	FAILED	137	2026-12-07 11:12:49.285	12m 3s	2m 14s	-	-	-	-	-
+11	d4/f8952c	32094907	spikesort_lupin (spikesort-lupin)	FAILED	1	2026-12-07 11:24:53.490	19h 16s	1m 45s	-	-	-	-	-
+13	ed/031ece	32212927	results_collector (result-collector)	SUBMITTED	-	2026-12-08 06:25:11.086	-	-	-	-	-	-	-

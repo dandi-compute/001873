@@ -1,0 +1,48 @@
+task_id	hash	native_id	name	status	exit	submit	duration	realtime	%cpu	peak_rss	peak_vmem	rchar	wchar
+2	ae/c51818	30968254	save_provenance (provenance)	COMPLETED	0	2026-11-29 13:02:48.118	1m 9s	337ms	3.8%	0	0	218.1 KB	127.3 KB
+1	3a/fb3428	30968256	job_dispatch (job-dispatch)	COMPLETED	0	2026-11-29 13:02:48.261	2m 44s	1m 26s	62.0%	19.5 GB	20.4 GB	39.2 MB	2.8 MB
+3	eb/f196a4	30968477	nwb_ecephys (nwb-ecephys)	COMPLETED	0	2026-11-29 13:05:32.833	4h 11m 31s	43m 38s	3.1%	5.9 GB	8.5 GB	57.1 MB	1.9 GB
+4	6a/861367	30968475	preprocessing (preprocessing)	COMPLETED	0	2026-11-29 13:05:32.610	9h 39m 7s	9m 3s	75.5%	6.5 GB	15.5 GB	129.1 MB	84 MB
+5	0c/bd7ce2	30968476	preprocessing (preprocessing)	COMPLETED	0	2026-11-29 13:05:32.715	9h 49m 17s	8m 17s	56.2%	6.6 GB	15.5 GB	131.4 MB	86.3 MB
+7	da/d62bda	30968478	preprocessing (preprocessing)	COMPLETED	0	2026-11-29 13:05:32.932	10h 9m 32s	11m 31s	54.2%	6.5 GB	15.4 GB	127.4 MB	82.3 MB
+6	66/163004	30968479	preprocessing (preprocessing)	COMPLETED	0	2026-11-29 13:05:33.041	10h 10m 17s	11m 58s	67.6%	6.5 GB	15.4 GB	181.2 MB	136 MB
+9	42/b50872	30968481	preprocessing (preprocessing)	COMPLETED	0	2026-11-29 13:05:33.350	10h 11m 22s	11m 1s	38.0%	6.6 GB	15.6 GB	214.7 MB	169.5 MB
+8	94/214831	30968480	preprocessing (preprocessing)	COMPLETED	0	2026-11-29 13:05:33.155	10h 12m 43s	11m 55s	49.9%	6.5 GB	15.5 GB	145.8 MB	98.9 MB
+11	38/cb671a	30968482	preprocessing (preprocessing)	COMPLETED	0	2026-11-29 13:05:33.452	10h 51m 27s	8m 26s	56.8%	6.7 GB	15.7 GB	246.2 MB	201 MB
+10	f2/cd3304	30968483	preprocessing (preprocessing)	COMPLETED	0	2026-11-29 13:05:33.563	11h 1m 42s	10m 29s	49.5%	6.7 GB	15.6 GB	242.7 MB	197.6 MB
+12	41/9db277	31024473	spikesort_lupin (spikesort-lupin)	COMPLETED	0	2026-11-29 22:44:41.296	1h 32m 55s	10m 25s	11.2%	8.8 GB	38.3 GB	705.7 MB	903 MB
+14	a6/4f868a	31028105	spikesort_lupin (spikesort-lupin)	COMPLETED	0	2026-11-29 23:15:05.925	2h 19m 31s	8m 58s	10.6%	8.7 GB	37.9 GB	1 GB	1.2 GB
+15	da/d01661	31028255	spikesort_lupin (spikesort-lupin)	COMPLETED	0	2026-11-29 23:15:51.478	2h 23m 31s	11m 55s	10.0%	10.8 GB	39.4 GB	1.2 GB	1.4 GB
+16	bc/308b73	31028396	spikesort_lupin (spikesort-lupin)	COMPLETED	0	2026-11-29 23:16:56.680	2h 22m 26s	11m 20s	9.8%	11.4 GB	39.4 GB	1.1 GB	1.4 GB
+17	a5/149212	31028587	spikesort_lupin (spikesort-lupin)	COMPLETED	0	2026-11-29 23:18:16.779	3h 21m 24s	7m 54s	13.6%	8.7 GB	38.2 GB	922.7 MB	1.1 GB
+18	42/819c78	31033498	spikesort_lupin (spikesort-lupin)	COMPLETED	0	2026-11-29 23:57:02.298	2h 48m 53s	13m 34s	10.6%	10.3 GB	40 GB	1.6 GB	1.8 GB
+19	54/056df9	31035020	spikesort_lupin (spikesort-lupin)	COMPLETED	0	2026-11-30 00:07:18.603	2h 46m 22s	10m 29s	9.3%	9.7 GB	39.1 GB	1.9 GB	2 GB
+20	f7/5926d6	31036233	postprocessing (postprocessing)	COMPLETED	0	2026-11-30 00:17:38.824	2h 50m 12s	3m 55s	26.0%	7.5 GB	14.4 GB	349.9 MB	1.9 GB
+24	bb/62f4ae	31048908	postprocessing (postprocessing)	COMPLETED	0	2026-11-30 02:39:41.642	31m 24s	3m 53s	25.0%	9 GB	15.6 GB	445 MB	2.6 GB
+23	f0/6fc33f	31043713	postprocessing (postprocessing)	COMPLETED	0	2026-11-30 01:39:22.993	1h 33m 53s	5m 51s	28.0%	10.3 GB	16.7 GB	532.4 MB	3.3 GB
+27	67/f153e9	31051073	curation (curation)	COMPLETED	0	2026-11-30 03:07:51.010	15m 15s	40.2s	13.1%	639.2 MB	1.7 GB	257.1 MB	419.5 KB
+28	9e/6bb9a9	31051249	curation (curation)	COMPLETED	0	2026-11-30 03:11:05.953	12m 20s	40.2s	14.3%	717.2 MB	2.8 GB	289.5 MB	14.5 MB
+21	0c/dcf735	31043368	postprocessing (postprocessing)	COMPLETED	0	2026-11-30 01:34:38.058	1h 57m 3s	4m 47s	27.4%	9.9 GB	16.5 GB	505 MB	3 GB
+22	3f/a8a63e	31043712	postprocessing (postprocessing)	COMPLETED	0	2026-11-30 01:39:22.734	1h 54m 43s	5m 23s	27.1%	11.2 GB	17.5 GB	586.8 MB	3.7 GB
+29	37/176e0b	31051339	curation (curation)	COMPLETED	0	2026-11-30 03:13:16.209	26m 10s	23.8s	25.4%	843.3 MB	2.9 GB	354.3 MB	14.5 MB
+30	26/bc8479	31052065	visualization (visualization)	COMPLETED	0	2026-11-30 03:23:07.402	18m 53s	4.8s	38.3%	178.5 MB	621.6 MB	84.5 MB	601.6 KB
+32	79/a356ab	31052552	curation (curation)	COMPLETED	0	2026-11-30 03:31:41.369	11m 44s	30.5s	19.3%	677.8 MB	2.4 GB	290 MB	14.5 MB
+31	ea/27d54c	31052070	visualization (visualization)	COMPLETED	0	2026-11-30 03:23:26.472	19m 59s	4s	41.6%	173.2 MB	620.6 MB	84.5 MB	601.6 KB
+34	64/cb69bf	31053044	visualization (visualization)	COMPLETED	0	2026-11-30 03:39:27.008	5m 44s	3.1s	53.2%	172.2 MB	621.6 MB	84.5 MB	601.6 KB
+33	56/e53f36	31052738	curation (curation)	COMPLETED	0	2026-11-30 03:34:06.712	11m 34s	33.8s	20.1%	871.2 MB	3 GB	362.9 MB	14.5 MB
+25	c6/22644c	31049446	postprocessing (postprocessing)	COMPLETED	0	2026-11-30 02:45:55.839	1h 10m 30s	7m 24s	24.1%	14.1 GB	20.2 GB	773.3 MB	5 GB
+26	56/099a11	31050005	postprocessing (postprocessing)	COMPLETED	0	2026-11-30 02:53:41.225	1h 3m 50s	7m 8s	22.5%	16.5 GB	22.5 GB	924.8 MB	6 GB
+36	ae/fc34a4	31053306	visualization (visualization)	COMPLETED	0	2026-11-30 03:43:26.572	19m 54s	8.3s	26.8%	184.8 MB	621.6 MB	84.5 MB	601.6 KB
+39	34/b14d6d	31053448	visualization (visualization)	COMPLETED	0	2026-11-30 03:45:41.200	36m 11s	2.8s	55.4%	173.5 MB	621.6 MB	84.5 MB	601.6 KB
+40	5b/634f5a	31054182	curation (curation)	COMPLETED	0	2026-11-30 03:56:27.303	32m 4s	43.3s	15.2%	1022 MB	3.1 GB	409.1 MB	14.5 MB
+41	4f/2bc10b	31054235	curation (curation)	COMPLETED	0	2026-11-30 03:57:32.257	31m 4s	47.5s	16.4%	1.9 GB	4 GB	425.2 MB	14.5 MB
+44	e1/d59ba0	31056139	visualization (visualization)	COMPLETED	0	2026-11-30 04:28:32.715	7m 18s	3.5s	56.8%	188.4 MB	621.6 MB	84.5 MB	601.6 KB
+45	38/017de9	31056140	visualization (visualization)	COMPLETED	0	2026-11-30 04:28:37.299	7m 29s	3.7s	42.5%	174.1 MB	620.6 MB	84.5 MB	601.6 KB
+35	70/a0d43c	31053211	quality_control (quality-control)	COMPLETED	0	2026-11-30 03:42:00.980	1h 5m 35s	23.7s	55.9%	1.3 GB	2.9 GB	3.2 GB	5.6 MB
+37	88/4f56f4	31053305	quality_control (quality-control)	COMPLETED	0	2026-11-30 03:43:26.276	1h 5m 55s	27.2s	51.6%	1.3 GB	2.8 GB	3.2 GB	5.3 MB
+38	28/9c5b42	31053428	quality_control (quality-control)	COMPLETED	0	2026-11-30 03:45:12.409	1h 10m 9s	27.7s	61.6%	1.3 GB	2.9 GB	3.2 GB	7.2 MB
+42	f6/097a06	31054671	quality_control (quality-control)	COMPLETED	0	2026-11-30 04:03:22.590	57m 9s	23.5s	58.7%	1.3 GB	2.9 GB	3.3 GB	5.5 MB
+43	54/469e32	31055500	quality_control (quality-control)	COMPLETED	0	2026-11-30 04:21:52.897	40m 18s	30.3s	50.2%	1.4 GB	3 GB	3.3 GB	6.2 MB
+46	df/1ebde4	31056492	quality_control (quality-control)	COMPLETED	0	2026-11-30 04:35:51.721	58m 29s	28.6s	62.0%	1.4 GB	3.1 GB	3.4 GB	6.9 MB
+47	f9/68d133	31056497	quality_control (quality-control)	COMPLETED	0	2026-11-30 04:36:06.366	59m 25s	28.4s	62.4%	1.5 GB	3.2 GB	3.4 GB	7.7 MB
+13	40/73d141	31025807	spikesort_lupin (spikesort-lupin)	FAILED	140	2026-11-29 22:54:50.897	13h 28m 51s	11h 59m 30s	-	-	-	-	-
