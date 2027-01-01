@@ -612,13 +612,6 @@ job-2609270ce5c5	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_s
 job-2609270ce5c5	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2609270ce5c5/logs/report.html	b1655226-b35b-4856-8652-7b6683da9d73
 job-2609270ce5c5	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2609270ce5c5/logs/timeline.html	e7357516-bfa2-4f38-9e3c-dc9157c9bfda
 job-2609270ce5c5	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2609270ce5c5/logs/trace.txt	40771d10-2c61-441a-8d08-735e1becf965
-job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/dataset_description.json	6c52f257-dd6f-445e-85ad-ffdd5d5e5c57
-job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/logs/dag.html	b82b058d-3b60-4b91-b992-c9a87a1bef7a
-job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/logs/job-25399798_slurm.log	c2031058-d90d-4044-9102-147c9489f265
-job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/logs/nextflow.log	1c87fc1e-b63a-450b-bd63-ee9dad98d2c3
-job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/logs/report.html	19f93e94-8f65-404f-adb9-4c5243e024f7
-job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/logs/timeline.html	b33a3f22-9816-4155-9a18-790971720bbb
-job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/logs/trace.txt	64c8e981-7f21-4238-9647-836d91373048
 job-261118583571	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-261118583571/dataset_description.json	98210af8-60c1-45fd-abc4-c5f654d42f04
 job-261118583571	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-261118583571/logs/dag.html	1475b330-12c1-4da5-86ec-8549ed3f0bb8
 job-261118583571	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-261118583571/logs/job-29752980_slurm.log	7a5b9ee9-f29a-42b1-a9bc-0c1ddfd00bf7
@@ -631,6 +624,13 @@ job-2611186fc7cd	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_s
 job-2611186fc7cd	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2611186fc7cd/logs/job-30033366_slurm.log	6dad1543-898d-44fe-aced-2d602aa84c93
 job-2611186fc7cd	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2611186fc7cd/logs/nextflow.log	f989a61a-edf7-48ac-a0cd-27a759622e31
 job-26111889649f	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-26111889649f/dataset_description.json	f9401549-ee62-42da-bf28-7c881c2cce23
+job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/dataset_description.json	6c52f257-dd6f-445e-85ad-ffdd5d5e5c57
+job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/logs/dag.html	b82b058d-3b60-4b91-b992-c9a87a1bef7a
+job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/logs/job-25399798_slurm.log	c2031058-d90d-4044-9102-147c9489f265
+job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/logs/nextflow.log	1c87fc1e-b63a-450b-bd63-ee9dad98d2c3
+job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/logs/report.html	19f93e94-8f65-404f-adb9-4c5243e024f7
+job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/logs/timeline.html	b33a3f22-9816-4155-9a18-790971720bbb
+job-2610095d2d10	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys/pipeline-aind+ephys/job-2610095d2d10/logs/trace.txt	64c8e981-7f21-4238-9647-836d91373048
 job-261109a0726b	derivatives/dandisets-000/dandiset-000620/sub-Elgar/sub-Elgar_ses-2022-09-10_ecephys/pipeline-lfp/job-261109a0726b/dataset_description.json	23583fe2-ecbe-48fa-8569-0c803ea864bb
 job-2611074c2f89	derivatives/dandisets-000/dandiset-000620/sub-Perle/sub-Perle_ses-2022-06-07_ecephys/pipeline-aind+ephys/job-2611074c2f89/dataset_description.json	206fa425-69ed-43a3-9c9e-bb95f66ba0ac
 job-2611074c2f89	derivatives/dandisets-000/dandiset-000620/sub-Perle/sub-Perle_ses-2022-06-07_ecephys/pipeline-aind+ephys/job-2611074c2f89/logs/dag.html	0732df4a-a9fe-40c0-bb9a-2ba864dd03ba
